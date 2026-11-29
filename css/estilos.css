@@ -355,6 +355,9 @@ em { font-style: italic; }
   z-index: -1;
 }
 .duo__foto { z-index: 0; }
+/* Foto cuadrada (para imágenes con texto que no deben recortarse) */
+.duo__foto--cuadrada img { aspect-ratio: 1 / 1; border-radius: 6px; }
+.duo__foto--cuadrada::after { border-radius: 6px; }
 .cita {
   margin: 28px 0 0;
   padding-left: 22px;
@@ -396,7 +399,7 @@ em { font-style: italic; }
 
 .recetas-rejilla {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: clamp(22px, 3vw, 40px);
 }
 .receta-tarjeta {
