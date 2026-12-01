@@ -396,7 +396,7 @@ em { font-style: italic; }
 
 .recetas-rejilla {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(22px, 3vw, 40px);
 }
 .receta-tarjeta {
@@ -413,7 +413,24 @@ em { font-style: italic; }
 .receta-tarjeta__cuerpo { padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
 .receta-tarjeta p { color: var(--tinta-suave); font-size: 0.98rem; }
 .receta-tarjeta .enlace-flecha { align-self: flex-start; margin-top: auto; }
+@media (max-width: 1000px) { .recetas-rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .recetas-rejilla { grid-template-columns: 1fr; } }
+
+.etiqueta-nuevo {
+  display: inline-block;
+  background: var(--oro);
+  color: var(--nopal-oscuro);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  margin-bottom: 14px;
+}
+.duo__foto--cuadrada img { aspect-ratio: 1 / 1; border-radius: 50%; }
+.duo__foto--cuadrada::after { border-radius: 50%; }
+.duo__foto--arco-cuadro img { aspect-ratio: 1 / 1; }
+.seccion--verde .duo__foto::after { border-color: rgba(197, 155, 39, 0.7); }
 
 .datos {
   display: flex;
